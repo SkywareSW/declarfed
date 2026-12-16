@@ -1,0 +1,4 @@
+[packages]
+prune = false
+dnf = ["git", "neovim"]
+flatpak = []
